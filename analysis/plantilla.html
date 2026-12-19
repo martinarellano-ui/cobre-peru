@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cobre peruano | Valor y volumen exportado, 2022–2026</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#18313a;font:17px/1.58 system-ui,sans-serif}
+header{background:#102f33;color:#fffcf6}main,footer,.head{width:min(1140px,90%);margin:auto}
+nav,.lead,.grid,.end,dl,.stats,.month{display:flex;align-items:center;justify-content:space-between;gap:24px}
+nav{padding:21px 0;border-bottom:1px solid #ffffff3b;font-size:14px}nav b{letter-spacing:.14em}nav b:before{content:"";background:#ea955e;display:inline-block;width:12px;height:12px;margin-right:10px;transform:rotate(45deg)}
+a{color:#02665a;text-underline-offset:4px}nav a{color:white}
+.lead{padding:52px 0 42px}.lead>div{flex:1.45}.lead>p{flex:1;color:#d8e8e1;max-width:410px;font-size:clamp(18px,1.6vw,22px)}
+h1,h2{font:normal clamp(43px,5.5vw,78px)/1.02 Georgia,serif;letter-spacing:-.038em;margin:14px 0}h1 em{color:#f7b385}
+.tag{font-weight:700;letter-spacing:.11em;text-transform:uppercase;font-size:12px;color:#9a431f}header .tag{color:#9ed6be}
+.stats{border-top:1px solid #ffffff3b;padding:25px 0 35px}.stats div{flex:1;font-size:15px;color:#ccdedb}.stats strong{display:block;font-size:clamp(32px,3.7vw,52px);color:#99dfcb;font-weight:550;line-height:1.35;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.stats div:nth-child(2) strong{color:#ffb688}
+section{padding:60px 0;border-bottom:1px solid #bcc9c4}h2{font-size:clamp(31px,3.1vw,46px);line-height:1.09}
+.grid{gap:4%}.copy{width:34%}.fig{width:62%}img{width:100%;display:block;border:1px solid #dae1dd}
+p{margin:15px 0}p:last-child{margin-bottom:0}.month{margin-top:30px;gap:7px}button{font:inherit;color:#16434a;padding:9px 0;flex:1;border:1px solid #9dafaa;background:transparent;cursor:pointer;border-radius:4px}button:hover{background:#d7e9e2}button[aria-pressed=true]{background:#065d55;color:#fff}
+dl{background:#e5ede7;padding:20px 3%;margin:10px 0 0;flex-wrap:wrap}dl[hidden]{display:none}dt,small{font-size:14px;color:#445c5e}dd{margin:0;font-size:clamp(21px,2.2vw,31px);font-weight:600;letter-spacing:-.04em}
+.end{align-items:start;gap:6%}.end div{flex:1}footer{padding:42px 0;font-size:15px}footer p{max-width:920px}footer a{display:inline-block;margin-right:12px}
+@media(max-width:850px){.lead,.grid,.end{display:block}.copy,.fig,.lead>p{width:100%;max-width:none}.fig{margin-top:24px}.lead{padding:32px 0}.stats{gap:12px}.stats div{font-size:13px}.stats strong{font-size:clamp(19px,5vw,34px)}section{padding:36px 0}.month{display:grid;grid-template-columns:repeat(5,1fr)}dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 10px}dt{font-size:13px}dd{font-size:19px}.end div+div{margin-top:27px}nav{font-size:12px}}
+@media(max-width:500px){.fig{overflow:auto}.fig img{min-width:545px}body{font-size:16px}.stats{align-items:start}.fig:after{content:"Desliza el gráfico para verlo completo.";font-size:12px;color:#435e60}}
+</style></head>
+<body><header><div class="head"><nav><b>PERÚ / COBRE</b><a href="#fuentes">Datos y fuentes ↓</a></nav>
+<div class="lead"><div><div class="tag">Enero a octubre · 2026 frente a 2025</div><h1>Más dólares,<br><em>menos toneladas</em></h1></div>
+<p>El Perú exportó cobre por US$ {{valor}} millones. Sin embargo, el volumen cayó en {{brecha}} toneladas. ¿Qué significa esta diferencia para una empresa de transporte minero?</p></div>
+<div class="stats"><div>Valor FOB<strong>{{var}} %</strong></div><div>Volumen exportado<strong>{{vol}} %</strong></div><div>Valor por tonelada<strong>{{uni}} %</strong></div></div></div></header>
+<main><section class="grid"><div class="copy"><div class="tag">01 / El contraste</div><h2>¿Hubo más carga?</h2>
+<p>En el país, el volumen de cobre exportado pasó de {{vol25}} a {{vol26}} toneladas. En cambio, el valor de las exportaciones subió de US$ {{valor25}} a US$ {{valor}} millones.</p>
+<p>Para programar viajes, la primera cifra que revisaría es el tonelaje contratado para la ruta.</p></div>
+<div class="fig" tabindex="0"><img src="{{figs1}}" alt="El valor FOB cambió {{var}} %, el volumen {{vol}} % y el valor unitario {{uni}} %."></div></section>
+<section><div class="grid"><div class="copy"><div class="tag">02 / El cambio de octubre</div><h2>Un mes cambió el balance</h2>
+<p>Hasta septiembre, el Perú llevaba {{saldo}} toneladas más que en 2025. Solo en octubre exportó {{oct}} toneladas menos que en octubre del año anterior.</p>
+<p><b>Elige un mes</b> para comparar los volúmenes y revisar el saldo acumulado hasta esa fecha.</p></div>
+<div class="fig" tabindex="0"><img src="{{figs2}}" alt="Abril registró el mayor aumento y octubre la mayor caída de volumen. El detalle se consulta en el selector."></div></div>
+<div class="month" role="group" aria-label="Mes de comparación">{{botones}}</div><div aria-live="polite">{{paneles}}</div>
+<small>Saldo: toneladas acumuladas en 2026 menos las de 2025 hasta el mes elegido. Las diferencias se calculan antes de redondear.</small></section>
+<section class="grid"><div class="copy"><div class="tag">03 / Perspectiva de cinco años</div><h2>¿Por qué subió el monto?</h2>
+<p>Por cada tonelada exportada, el valor promedio pasó de US$ {{ayer}} en 2025 a US$ {{hoy}} en 2026. Ese aumento compensó la caída del volumen.</p>
+<p>Se dividió el valor FOB acumulado entre las toneladas del periodo. El resultado difiere de una cotización diaria y de una tarifa de transporte.</p></div>
+<div class="fig" tabindex="0"><img src="{{figs3}}" alt="El valor unitario subió de US$ {{ayer}} a US$ {{hoy}}, el mayor de los cinco periodos."></div></section>
+<section class="end"><div><div class="tag">Decisión operativa</div><h2>Antes de ampliar la flota</h2></div><div><p>Revisaría los pedidos confirmados por ruta, la capacidad disponible y los tiempos de retorno. Si faltan unidades solo en semanas puntuales, compararía el costo de alquilar con el de mantener una unidad adicional.</p>
+<p>Las cifras son nacionales. No identifican clientes, rutas, peso bruto del concentrado ni viajes por carretera.</p></div></section></main>
+<footer id="fuentes"><div class="tag">Datos y método</div><p>Banco Central de Reserva del Perú, BCRPData. Series mensuales de cobre:
+<a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN38782BM/html">valor FOB</a>
+<a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN38783BM/html">volumen</a></p>
+<p>Consulta del 19 de diciembre de 2026. Se unieron 58 meses y se compararon los diez primeros meses de cada año, de 2022 a 2026. Cálculos y gráficos en Python.</p>
+<p><a download="comparacion_mensual.csv" href="{{csv}}">Descargar meses (CSV)</a>
+<a download="periodos.csv" href="{{periodos}}">Descargar períodos (CSV)</a>
+<a href="https://github.com/martinarellano-ui/cobre-peru">Proyecto en GitHub ↗</a></p></footer>
+<script>
+const buttons=document.querySelectorAll('.month button');
+buttons.forEach(b=>b.addEventListener('click',()=>buttons.forEach(el=>{
+ el.setAttribute('aria-pressed',String(el===b));
+ document.getElementById(el.getAttribute('aria-controls')).hidden=el!==b;
+})));
+</script></body></html>

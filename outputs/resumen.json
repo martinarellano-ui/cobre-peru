@@ -1,0 +1,17 @@
+{
+  "observaciones_iniciales": 116,
+  "observaciones_limpias": 116,
+  "meses_unidos": 58,
+  "meses_comparables": 50,
+  "variaciones": {
+    "fob_millones": 38.73557224242419,
+    "toneladas": -3.2228458875948607,
+    "usd_t": 43.35570570848262
+  },
+  "diferencia_t": -72647.54688825877,
+  "diferencia_millones": 9079.129966340002,
+  "saldo_sep_t": 11847.99011951097,
+  "var_hasta_sep": 0.6006961805166577,
+  "alzas": 5,
+  "bajas": 5
+}
